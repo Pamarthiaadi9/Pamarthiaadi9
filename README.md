@@ -1,3 +1,9 @@
+Hi 👋, I'm Pamarthi Aadi Siva Kartheek
+
+M.Tech Cybersecurity Student | AI & Machine Learning Enthusiast | Researcher | Cloud Learner
+
+Passionate about building secure and intelligent systems by combining Artificial Intelligence, Cybersecurity, and Software Development. I enjoy solving real-world problems through research, coding, and continuous learning while exploring emerging technologies.
+
 # 💫 About Me:
 🔭 I'm currently working on<br>- AI-powered Cybersecurity projects<br>- Malware Detection using Machine Learning<br>- Network Security & Threat Analysis<br><br>👯 I'm looking to collaborate on<br>- Open Source Cybersecurity Projects<br>- AI/ML Research<br>- Python-based Applications<br><br>🤝 I'm looking for help with<br>- Advanced Penetration Testing<br>- Reverse Engineering<br>- Cloud Security Architecture<br><br>🌱 I'm currently learning<br>- Ethical Hacking<br>- Digital Forensics<br>- SIEM & SOC Operations<br>- DevSecOps<br>- AWS & Azure Security<br><br>💬 Ask me about<br>- Python<br>- Machine Learning<br>- Cybersecurity<br>- SQL<br>- Linux<br>- Git & GitHub<br><br>⚡ Fun fact<br>I enjoy turning complex security and AI concepts into practical real-world solutions.
 
